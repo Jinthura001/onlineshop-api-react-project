@@ -1,0 +1,19 @@
+.item_detail{
+    height: 2000px;
+    width: 100%;
+    border: 1px solid green;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.product{
+    height: 200px;
+    width: 30%;
+    border: 1px solid red;
+    
+}
+.product_detail{
+    height: 160px;
+    width: 30%;
+    border: 1px solid black;
+}
